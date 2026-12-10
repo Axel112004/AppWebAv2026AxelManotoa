@@ -11,5 +11,6 @@
   <Folder Name="/WebAppPoliMusicV4_ASPX_ASMX_F4.8/">
     <Project Path="WebAppPoliMusicV4_ASPX_ASMX_F4.8/WebAppPoliMusicV4/WebAppPoliMusicV4.csproj" Id="fc8b6f45-3b25-4747-a5c0-6958151cb54c" />
     <Project Path="WebAppPoliMusicV4_ASPX_ASMX_F4.8/WebServicePoliMusicV4/WebServicePoliMusicV4.csproj" Id="14c37176-cb7f-488e-9fa5-5f225034d94f" />
+    <Project Path="WebAppPoliMusicV4_ASPX_ASMX_F4.8/WebApiPoliMusicRestXMLV4/WebApiPoliMusicRestXMLV4.csproj" />
   </Folder>
 </Solution>

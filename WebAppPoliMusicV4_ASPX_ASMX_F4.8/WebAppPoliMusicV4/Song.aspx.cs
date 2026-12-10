@@ -1,4 +1,9 @@
-﻿using System;
+using System.Collections.Generic;
+using System.Configuration;
+using System.Net.Http;
+using Newtonsoft.Json;
+using WebAppPoliMusicV4.Models;
+using System;
 using System.Data;
 
 namespace WebAppPoliMusicV4
@@ -11,6 +16,29 @@ namespace WebAppPoliMusicV4
             {
                 BindData();
                 BindDataSet();
+                LoadSongsRestXml();
+            }
+        }
+
+        private async void LoadSongsRestXml()
+        {
+            string apiSongUrl = ConfigurationManager.AppSettings["ApiSongUrl"].ToString();
+            using (HttpClient client = new HttpClient())
+            {
+                try
+                {
+                    HttpResponseMessage response = await client.GetAsync(apiSongUrl);
+                    response.EnsureSuccessStatusCode();
+                    string json = await response.Content.ReadAsStringAsync();
+                    var songs = JsonConvert.DeserializeObject<List<SongModel>>(json);
+                    gridViewSongRestXml.DataSource = songs;
+                    gridViewSongRestXml.DataBind();
+                }
+                catch (Exception ex)
+                {
+                    Response.Write("<script>alert('Error: " +
+                        System.Web.HttpUtility.JavaScriptStringEncode(ex.Message) + "');</script>");
+                }
             }
         }
 

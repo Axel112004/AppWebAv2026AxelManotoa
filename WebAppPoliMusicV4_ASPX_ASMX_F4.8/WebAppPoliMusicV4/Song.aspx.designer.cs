@@ -1,4 +1,4 @@
-﻿//------------------------------------------------------------------------------
+//------------------------------------------------------------------------------
 // <generado automáticamente>
 //     Este código fue generado por una herramienta.
 //
@@ -13,6 +13,7 @@ namespace WebAppPoliMusicV4
 
     public partial class Song
     {
+        protected global::System.Web.UI.WebControls.GridView gridViewSongRestXml;
 
         /// <summary>
         /// Control gridViewSong.

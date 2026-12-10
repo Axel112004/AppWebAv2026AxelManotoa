@@ -306,4 +306,8 @@
     <Reference Include="System.Runtime.Serialization" />
     <Compile Include="Service References\ServiceReferenceSong\Reference.cs" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Models\SongModel.cs" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
 </Project>
